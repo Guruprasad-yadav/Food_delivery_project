@@ -1,0 +1,104 @@
+.place-order {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin: 50px auto;
+  padding: 20px 40px;
+  max-width: 1100px;
+}
+
+.place-order-left,
+.place-order-right {
+  width: 48%;
+}
+
+.place-order-left .title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.place-order-left input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+.place-order-left input:focus {
+  border-color: #ff4b2b;
+  box-shadow: 0px 0px 4px rgba(255, 75, 43, 0.3);
+}
+
+.multi-fields {
+  display: flex;
+  gap: 12px;
+}
+
+.multi-fields input {
+  width: 50%;
+}
+
+/* Right Side (Cart Summary Box) */
+.place-order-right {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.cart-total h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.cart-total-details {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.cart-total-details b {
+  font-size: 18px;
+}
+
+.place-order-right button {
+  width: 100%;
+  padding: 14px 0;
+  margin-top: 20px;
+  background-color: #ff4b2b;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.place-order-right button:hover {
+  background-color: #e63d1a;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .place-order {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .place-order-left,
+  .place-order-right {
+    width: 100%;
+  }
+
+  .place-order-right {
+    margin-top: 20px;
+  }
+}

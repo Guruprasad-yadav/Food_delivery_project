@@ -1,0 +1,168 @@
+/* iOS style dimmed background */
+
+/* Disable page scrolling */
+.no-scroll {
+    overflow: hidden;
+    height: 100vh;
+}
+
+.login-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.35); /* iPhone blur shade */
+    backdrop-filter: blur(20px);     /* Apple glass blur */
+    -webkit-backdrop-filter: blur(20px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+/* iPhone rounded glass card */
+.login-popup-container {
+    width: 360px;
+    padding: 28px;
+    border-radius: 30px; /* iPhone curve */
+
+    background: rgba(255, 255, 255, 0.55); /* soft glass white */
+    backdrop-filter: blur(25px) saturate(180%); 
+    -webkit-backdrop-filter: blur(25px) saturate(180%);
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25); /* soft iOS drop shadow */
+    border: 1px solid rgba(255,255,255,0.45);
+
+    color: #111; /* iOS dark text */
+    animation: iosPop 0.25s ease-out;
+}
+
+/* popup smooth scale like iPhone dialog */
+@keyframes iosPop {
+    0% { transform: scale(0.85); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+
+/* Title row */
+.login-popup-title{
+    margin-bottom: 20px;
+}
+
+.login-popup-title h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #0a0404;
+    text-align: center;
+    margin: 0;
+}
+
+.login-popup-title img {
+    position:absolute;
+    right: 20px;
+    top:30px;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: 0.2s;
+}
+
+.login-popup-title img:hover {
+    opacity: 1;
+}
+
+
+/* Inputs – iPhone style rounded soft fields */
+.login-popup-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.login-popup-inputs input {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 14px;
+    
+    border: 1px solid rgba(0,0,0,0.12);
+    background: rgba(255, 255, 255, 0.8);
+
+    font-size: 15px;
+    color: #111;
+
+    transition: 0.2s;
+}
+
+/* input focus - iOS blue glow */
+.login-popup-inputs input:focus {
+    border-color: #007aff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0,122,255,0.25);
+}
+
+.login-popup-inputs input::placeholder {
+    color: #555;
+}
+
+
+/* iPhone style button */
+.login-popup-container button {
+    width: 100%;
+    padding: 14px 0;
+    margin-top: 20px;
+
+    border: none;
+    border-radius: 14px;
+
+    background: #007aff; /* iOS blue */
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.login-popup-container button:hover {
+    background: #006ae6;
+}
+
+
+/* Terms */
+.login-popup-condition {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.login-popup-condition p {
+    font-size: 13px;
+    color: #333;
+}
+
+
+/* Checkbox Apple style */
+.login-popup-condition input {
+    width: 18px;
+    height: 18px;
+    accent-color: #007aff;
+}
+
+
+/* Login / Signup toggle */
+.login-popup-container p {
+    font-size: 14px;
+    color: #333;
+}
+
+.login-popup-container span {
+    color: #007aff; /* iOS link blue */
+    font-weight: 600;
+    cursor: pointer;
+}
